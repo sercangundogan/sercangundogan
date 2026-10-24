@@ -1,16 +1,31 @@
 # Hi, I'm Sercan
 
-Frontend-focused Software Developer with 5+ years of experience building
-enterprise SaaS and independent products with React, TypeScript, Next.js, and React Native.
+Senior Frontend Engineer with 5+ years of experience building production SaaS,
+web, and mobile products with React, TypeScript, Next.js, and React Native.
 
-Currently at [Sociality.io](https://sociality.io) on a platform serving 100+ enterprise
-customers across 20+ countries, and shipping independent products such as
-[Rewordly](https://rewordly.store), [Seoneer](https://seoneer.vercel.app), [Livoic](https://github.com/sercangundogan/livoic), and [Brandisy](https://brandisy.io).
+Currently a Senior Frontend Developer at [Panates](https://www.panates.com),
+focused on code quality, reusable architecture, and user experience. Previously
+spent five years at [Sociality.io](https://sociality.io) on a platform serving
+100+ enterprise customers across 20+ countries. I also ship independent products
+such as [Rewordly](https://rewordly.store), [Seoneer](https://seoneer.vercel.app),
+[Livoic](https://github.com/sercangundogan/livoic), and [Brandisy](https://brandisy.io).
 
 ## What I work with
 
 React · TypeScript · Next.js · React Native · Redux Toolkit
 Node.js · Python · Docker · GitHub Actions · Cloudflare
+
+## Experience
+
+**Senior Frontend Developer** — [Panates](https://www.panates.com) · Oct 2026 – Present  
+Developing and maintaining frontend applications, with a focus on code quality,
+reusable architecture, and user experience.
+
+**Frontend Developer** — [Sociality.io](https://sociality.io) · Sep 2021 – Oct 2026  
+Built and maintained a SaaS platform serving 100+ enterprise customers across 20+
+countries using React, TypeScript, Next.js, React Native, and Laravel. Helped lead
+a Laravel/PHP → React/TypeScript migration, React Native app releases, and a Next.js
+rebuild of the company site (PageSpeed ~30–40 → 85–95).
 
 ## Competitions
 
