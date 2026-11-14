@@ -50,14 +50,14 @@ that belongs on the same list.
 AI-powered Chrome extension for rewriting, grammar, tone, and clarity on selected text.
 TypeScript · Chrome Extension APIs · Webpack
 
-[GitHub](https://github.com/sercangundogan/rewordly) · [Chrome Web Store](https://chromewebstore.google.com/detail/rewordly/bpadlnmafgmnggjjggckmoggkeimhojp)
+[Chrome Web Store](https://chromewebstore.google.com/detail/rewordly/bpadlnmafgmnggjjggckmoggkeimhojp)
 
 ### Rewordly Web
 Next.js SaaS behind Rewordly — marketing site, auth, dashboard, AI APIs, usage limits,
 subscriptions, and payments.
 Next.js · TypeScript · Supabase · OpenAI
 
-[GitHub](https://github.com/sercangundogan/rewordly-web) · [Website](https://rewordly.store)
+[Website](https://rewordly.store)
 
 ### Seoneer
 Autonomous SEO engineer for GitHub-hosted Next.js projects. It understands the product
