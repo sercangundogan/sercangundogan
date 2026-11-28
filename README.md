@@ -7,7 +7,7 @@ Currently a Senior Frontend Developer at [Panates](https://www.panates.com),
 focused on code quality, reusable architecture, and user experience. Previously
 spent five years at [Sociality.io](https://sociality.io) on a platform serving
 100+ enterprise customers across 20+ countries. I also ship independent products
-such as [Rewordly](https://rewordly.store), [Seoneer](https://seoneer.vercel.app),
+such as [Rewordly](https://rewordly.io), [Seoneer](https://seoneer.vercel.app),
 [Livoic](https://github.com/sercangundogan/livoic), and [Brandisy](https://brandisy.io).
 
 ## What I work with
@@ -57,7 +57,7 @@ Next.js SaaS behind Rewordly — marketing site, auth, dashboard, AI APIs, usage
 subscriptions, and payments.
 Next.js · TypeScript · Supabase · OpenAI
 
-[Website](https://rewordly.store)
+[Website](https://rewordly.io)
 
 ### Seoneer
 Autonomous SEO engineer for GitHub-hosted Next.js projects. It understands the product
@@ -95,4 +95,4 @@ Next.js · TypeScript · Supabase · OpenAI
 
 ## Links
 
-[Portfolio](https://sercangundogan.com) · [LinkedIn](https://www.linkedin.com/in/sercangundogan) · [Rewordly](https://rewordly.store)
+[Portfolio](https://sercangundogan.com) · [LinkedIn](https://www.linkedin.com/in/sercangundogan) · [Rewordly](https://rewordly.io)
